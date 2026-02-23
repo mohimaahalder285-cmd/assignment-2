@@ -1,0 +1,89 @@
+import math
+
+'''checking factorial'''
+def factorial(n):
+    if n < 0: return "Undefined for negative numbers"
+    res = 1
+    for i in range(1, n + 1):
+        res *= i
+    return res
+
+'''checking for prime'''
+def is_prime(n):
+    if n < 2: return False
+    for i in range(2, int(n**0.5) + 1):
+        if n % i == 0: return False
+    return True
+
+'''checking for fibonacci'''
+    if n <= 0: return 0
+    elif n == 1: return 1
+    a, b = 0, 1
+    for _ in range(2, n + 1):
+        a, b = b, a + b
+    return b
+
+'''calculating sum of the digits'''
+def sum_of_digits(n):
+    return sum(int(d) for d in str(abs(n)))
+
+'''reversing the number'''
+def reverse_number(n):
+    sign = -1 if n < 0 else 1
+    rev = int(str(abs(n))[::-1])
+    return sign * rev
+
+'''armstrong number checking'''
+def is_armstrong(n):
+    digits = [int(d) for d in str(abs(n))]
+    power = len(digits)
+    return sum(d**power for d in digits) == n
+
+'''checking for gratest common divisor'''
+    while b:
+        a, b = b, a % b
+    return a
+
+'''checking for least common multiple'''
+def lcm(a, b):
+    if a == 0 or b == 0: return 0
+    return abs(a * b) // gcd(a, b)
+
+'''checking for perfect number'''
+def is_perfect_number(n):
+    if n < 1: return False
+    divisors_sum = sum(i for i in range(1, n) if n % i == 0)
+    return divisors_sum == n
+
+'''final menu'''
+def menu():
+    while True:
+        print("NUMBER SYSTEM FUNCTIONS")
+        print("1. Factorial      2. Prime Check    3. Fibonacci")
+        print("4. Sum of Digits  5. Reverse Num    6. Armstrong Check")
+        print("7. GCD            8. LCM            9. Perfect Number")
+        print("10. Exit")
+        
+        ch = input("Enter choice: ")
+        if ch == '10': break
+        
+        try:
+            if ch in ['7', '8']:
+                num1 = int(input("Enter first number: "))
+                num2 = int(input("Enter second number: "))
+                if ch == '7': print(f"GCD: {gcd(num1, num2)}")
+                else: print(f"LCM: {lcm(num1, num2)}")
+            else:
+                val = int(input("Enter number: "))
+                if ch == '1': print(f"Factorial: {factorial(val)}")
+                elif ch == '2': print(f"Is Prime: {is_prime(val)}")
+                elif ch == '3': print(f"Fibonacci({val}): {fibonacci(val)}")
+                elif ch == '4': print(f"Sum of digits: {sum_of_digits(val)}")
+                elif ch == '5': print(f"Reversed: {reverse_number(val)}")
+                elif ch == '6': print(f"Is Armstrong: {is_armstrong(val)}")
+                elif ch == '9': print(f"Is Perfect: {is_perfect_number(val)}")
+        except ValueError:
+            print("Invalid input! Please enter integers.")
+
+
+menu()

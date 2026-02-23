@@ -1,0 +1,9 @@
+def multiplication_table():
+    '''taking number and range as input'''
+    number = int(input("Number: "))
+    rangee = int(input("Range: "))
+    '''printing the table'''
+    for i in range(1, rangee + 1):
+        print(f"{number} x {i} = {number * i}")
+
+multiplication_table()

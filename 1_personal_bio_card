@@ -1,0 +1,16 @@
+def personal_bio_card():
+    name, age = "Mohimaa", "21 years"
+    course, college = "Python Programming", "xyz university"
+    email = "mohimaa@example.com"
+
+    print("+" + "-"*40 + "+")
+    print(f"| {'STUDENT BIO CARD':^38} |")
+    print("+" + "-"*40 + "+")
+    print(f"| Name    : {name:<26} |")
+    print(f"| Age     : {age:<26} |")
+    print(f"| Course  : {course:<26} |")
+    print(f"| College : {college:<26} |")
+    print(f"| Email   : {email:<26} |")
+    print("+" + "-"*40 + "+")
+
+personal_bio_card_bio_card()

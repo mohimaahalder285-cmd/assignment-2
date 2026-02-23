@@ -1,0 +1,63 @@
+def count_words(text):
+    '''coutning words'''
+    return len(text.split())
+
+def count_vowels(text):
+    '''counting vowels'''
+    vowels = "aeiouAEIOU"
+    return sum(1 for char in text if char in vowels)
+
+def count_consonants(text):
+    '''counting consonants'''
+    vowels = "aeiouAEIOU"
+    return sum(1 for char in text if char.isalpha() and char not in vowels)
+
+def reverse_text(text):
+    '''reversing text'''
+    return text[::-1]
+
+def is_palindrome(text):
+   '''creating palindrome after cleaning and converting to lowercase'''
+    cleaned = "".join(text.split()).lower()
+    return cleaned == cleaned[::-1]
+
+def remove_vowels(text):
+    '''removing vowels'''
+    vowels = "aeiouAEIOU"
+    return "".join(char for char in text if char not in vowels)
+
+def word_frequency(text):
+    '''displaying frequency of words'''
+    words = text.lower().split()
+    frequency = {}
+    for word in words:
+        frequency[word] = frequency.get(word, 0) + 1
+    return frequency
+
+def longest_word(text):
+    '''finding longest word'''
+    words = text.split()
+    if not words:
+        return ""
+    return max(words, key=len)
+
+def analyze_text():
+    user_input = input("Enter text: ")
+    print("\n=== TEXT ANALYSIS ===")
+    '''computing all functions'''
+    print(f"Words: {count_words(user_input)}")
+    print(f"Vowels: {count_vowels(user_input)}")
+    print(f"Consonants: {count_consonants(user_input)}")
+    print(f"Reversed: {reverse_text(user_input)}")
+    print(f"Palindrome: {'Yes' if is_palindrome(user_input) else 'No'}")
+    print(f"Without vowels: {remove_vowels(user_input)}")
+    
+    long_word = longest_word(user_input)
+    print(f"Longest word: {long_word} ({len(long_word)} letters)")
+    
+    freq = word_frequency(user_input)
+    freq_str = ", ".join([f"{k}: {v}" for k, v in freq.items()])
+    print(f"Word Frequency: {freq_str}")
+
+'''analysing'''
+analyze_text()

@@ -1,0 +1,10 @@
+def palindrome():
+    str = input("Enter: ").lower()
+    reversed = s[::-1]
+    print("Reversed:", reversed)
+    if str == reversed:
+        print("Palindrome")
+    else:
+        print("Not Palindrome")
+
+palindrome()

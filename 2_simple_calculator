@@ -1,0 +1,15 @@
+def simple_calculator():
+    """starting the try block to clculate"""
+        try:
+        n1 = float(input("First number: "))
+        n2 = float(input("Second number: "))
+        print(f"Addition: {n1+n2}, Subtraction: {n1-n2}, Multiplication: {n1*n2}")
+        if n2 != 0:
+            print(f"Division: {n1/n2:.2f}, Modulus: {n1%n2}")
+        else:
+            print("Division/Modulus: Error (Div by 0)")
+        print(f"Exponentiation: {n1**n2}")
+    except ValueError:
+        print("Invalid input!")
+
+simple_calculator()

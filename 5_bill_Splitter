@@ -1,0 +1,16 @@
+def bill_splitter():
+    '''taking bill amount as input'''
+    bill = float(input("Total bill: "))
+    '''taking number of people as input'''
+    people = int(input("People: "))
+    '''taking tax percent as input'''
+    tax_percent = float(input("Tax %: "))
+    '''taking tip percent as input'''
+    tip_percent = float(input("Tip %: "))
+'''calculating everything'''
+    tax = bill * (tax_p/100)
+    tip = bill * (tip_p/100)
+    total = bill + tax + tip
+    print(f"Tax: {tax}, Tip: {tip}, Total: {total}, Per Person: {total/people}")
+
+bill_splitter()

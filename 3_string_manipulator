@@ -1,0 +1,15 @@
+def string_manipulator():
+    """taking text as input"""
+    text = input("Enter sentence: ").strip()
+    """splitting the words"""
+    words = text.split()
+    '''counting characters with and without space'''
+    print(f"Chars: {len(text)}, Chars (no space): {len(text.replace(' ',''))}")
+    '''coutning words and converting to uppercase anfd lowercase'''
+    print(f"Words: {len(words)}, Upper: {text.upper()}, Lower: {text.lower()}")
+    '''title and reversed'''
+    print(f"Title: {text.title()}, Reversed: {text[::-1]}")
+    if words:
+        print(f"First: {words[0]}, Last: {words[-1]}")
+
+string_manipulator()

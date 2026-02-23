@@ -1,0 +1,17 @@
+def grade_calculator():
+    marks = [float(input(f"Subject {i+1} marks: ")) for i in range(5)]
+    total = sum(marks)
+    percentage = total / 5
+    
+    if all(m >= 40 for m in marks):
+        result = "PASS"
+        if percent >= 90: grade = "A+"
+        elif percent >= 80: grade = "A"
+        elif percent >= 70: grade = "B"
+        else: grade = "C"
+    else:
+        result, grade = "FAIL", "F"
+        
+    print(f"Total: {total}/500, Percentage: {percent}%, Grade: {grade}, Result: {result}")
+
+grade_calculator()

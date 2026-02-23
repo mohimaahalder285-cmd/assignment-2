@@ -1,0 +1,8 @@
+def sum_average_calculator():
+    '''taking input of how many numbers'''
+    n = int(input("How many numbers? "))
+    nums = [float(input(f"Num {i+1}: ")) for i in range(n)]
+    '''printing the average'''
+    print(f"Sum: {sum(nums)}, Avg: {sum(nums)/n}, Max: {max(nums)}, Min: {min(nums)}")
+
+sum_average_calculator()

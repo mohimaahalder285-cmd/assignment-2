@@ -1,0 +1,17 @@
+def ticket_pricing_system():
+    '''taking age,day and quantity as input'''
+    age = int(input("Age: "))
+    day = input("Day: ").lower()
+    quantity = int(input("Tickets: "))
+    '''checking and ci=omputing conditions'''
+    if age < 3: price = 0
+    elif age <= 12: price = 150
+    elif age < 60: price = 300
+    else: price = 200
+    '''calculating discounts'''
+    discount = 0.2 if day in ['friday', 'saturday', 'sunday'] else 0
+    final = (price * (1 - discount)) * quantity
+    '''printing final amount'''
+    print(f"Total Amount: ₹{final}")
+
+ticket_pricing_system()

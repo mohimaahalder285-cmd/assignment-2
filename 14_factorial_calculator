@@ -1,0 +1,13 @@
+def factorial():
+    '''taking number as input'''
+    number = int(input("Number: "))
+    if number < 0: print("No negative factorials.")
+    else:
+        result, steps = 1, []
+        for i in range(num, 0, -1):
+            result *= i
+            steps.append(str(i))
+            '''printing'''
+        print(f"{number}! = {' x '.join(steps)} = {result}")
+
+factorial()

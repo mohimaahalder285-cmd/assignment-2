@@ -1,0 +1,14 @@
+import random
+def number_guesser():
+    target, attempts = random.randint(1, 100), 7
+    for i in range(1, attempts + 1):
+        '''guessing'''
+        guess = int(input(f"Try {i}: "))
+        if guess == target: 
+            print("Win"); return
+            '''checking how close or far'''
+        print("Too High" if guess > target else "Too Low")
+        if abs(guess - target) <= 5: print("Hint: Very close")
+    print(f"Lost. It was {target}")
+
+number_guesser()
